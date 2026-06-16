@@ -5,7 +5,7 @@ My personal development environment configuration.
 ## Environment
 * **OS**: MacOS
 * **Management**: GNU Stow
-* **Terminal**: iTerm2
+* **Terminal**: Ghostty
 * **Multiplexer**: tmux
 * **Editor**: Neovim
 * **Shell**: Zsh (Oh My Zsh)
