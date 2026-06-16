@@ -8,6 +8,6 @@ return { -- File Tree UI
 	},
 	lazy = false, -- neo-tree will lazily load itself
 	config = function()
-		vim.keymap.set('n', '<C-n>', ':Neotree filesystem reveal left<CR>', { desc = 'Neotree reveal on the left'})
+		vim.keymap.set('n', '<C-n>', ':Neotree filesystem toggle left<CR>', { desc = 'Neotree reveal on the left'})
 	end
 }
